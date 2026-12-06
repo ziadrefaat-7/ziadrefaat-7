@@ -1,4 +1,4 @@
-
+![Ziad Refaat - GitHub Banner](./ziad_github_integrated_banner.png)
 # Hi, I'm Ziad Refaat 👋
 
 ### Computer Science Student | Innovation University (IU)
