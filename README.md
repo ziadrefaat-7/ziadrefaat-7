@@ -1,5 +1,5 @@
 ![Ziad Refaat - GitHub Banner](./IMG_9388.png)
-# Hi, I'm Ziad Refaat 👋
+# Hi, I'm Ziad Refaat
 
 ### Computer Science Student | Innovation University (IU)
 
@@ -7,15 +7,15 @@ Welcome to my GitHub profile!
 
 I'm a Computer Science student interested in technology, programming, hardware projects, and problem solving.
 
-## 🚀 About Me
+##  About Me
 
 - 🎓 Computer Science Student at Innovation University.
-- 💻 Interested in Software Development.
-- 🔧 Interested in Arduino and Embedded Systems.
-- 🤖 Exploring Artificial Intelligence.
-- 🌱 Always learning and building new projects.
+-  Interested in Software Development.
+-  Interested in Arduino and Embedded Systems.
+-  Exploring Artificial Intelligence.
+-  Always learning and building new projects.
 
-## 🛠️ My Projects
+## 🤖 My Projects
 
 ### 1. Smart Trash Bin
 An automatic smart trash bin built using Arduino, sensors, a motor, and electronic components.
@@ -23,30 +23,27 @@ An automatic smart trash bin built using Arduino, sensors, a motor, and electron
 ### 2. Heart Rate Monitor
 A project designed to measure heart rate using electronic sensors.
 
-## 📚 Courses
+##  Courses
 
 - Find Insights with AI – Cisco
-- Computer Hardware Basics
+- Computer Hardware Basics - Cisco
 
-## 🎯 My Goal
+##  My Goal ✨
 
 To improve my technical skills, build creative projects, and grow as a Computer Science professional.
 
----
 
-**Thanks for visiting my profile!** ⭐
+##  Skills & Technologies
 
-## 🛠️ Skills & Technologies
+-  C++ Programming 
+-  Arduino
+-  Electronics
+-  Computer Hardware
+-  Sensors
+-  AI Fundamentals
+-  Embedded Systems (Beginner)
 
-- 💻 C++ Programming 
-- 🔧 Arduino
-- ⚡ Electronics
-- 🖥️ Computer Hardware
-- 📡 Sensors
-- 🤖 AI Fundamentals
-- 🔌 Embedded Systems (Beginner)
-
-## 📚 My Learning Journey
+##  My Learning Journey
 
 - Learning C++ Programming.
 - Exploring Computer Hardware.
@@ -54,3 +51,6 @@ To improve my technical skills, build creative projects, and grow as a Computer 
 - Learning the fundamentals of Artificial Intelligence.
 - Improving my problem-solving skills.
   
+_____________________________
+
+**Thanks for visiting my profile!** ⭐
