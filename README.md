@@ -53,4 +53,4 @@ To improve my technical skills, build creative projects, and grow as a Computer 
 - Building Arduino-based projects.
 - Learning the fundamentals of Artificial Intelligence.
 - Improving my problem-solving skills.
-- 
+  
