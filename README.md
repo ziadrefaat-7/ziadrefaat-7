@@ -35,3 +35,22 @@ To improve my technical skills, build creative projects, and grow as a Computer 
 ---
 
 **Thanks for visiting my profile!** ⭐
+
+## 🛠️ Skills & Technologies
+
+- 💻 C++ Programming 
+- 🔧 Arduino
+- ⚡ Electronics
+- 🖥️ Computer Hardware
+- 📡 Sensors
+- 🤖 AI Fundamentals
+- 🔌 Embedded Systems (Beginner)
+
+## 📚 My Learning Journey
+
+- Learning C++ Programming.
+- Exploring Computer Hardware.
+- Building Arduino-based projects.
+- Learning the fundamentals of Artificial Intelligence.
+- Improving my problem-solving skills.
+- 
