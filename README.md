@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**ziadrefaat-7/ziadrefaat-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ziad Refaat 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Innovation University (IU)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Science student interested in technology, programming, hardware projects, and problem solving.
+
+## 🚀 About Me
+
+- 🎓 Computer Science Student at Innovation University.
+- 💻 Interested in Software Development.
+- 🔧 Interested in Arduino and Embedded Systems.
+- 🤖 Exploring Artificial Intelligence.
+- 🌱 Always learning and building new projects.
+
+## 🛠️ My Projects
+
+### 1. Smart Trash Bin
+An automatic smart trash bin built using Arduino, sensors, a motor, and electronic components.
+
+### 2. Heart Rate Monitor
+A project designed to measure heart rate using electronic sensors.
+
+## 📚 Courses
+
+- Find Insights with AI – Cisco
+- Computer Hardware Basics
+
+## 🎯 My Goal
+
+To improve my technical skills, build creative projects, and grow as a Computer Science professional.
+
+---
+
+**Thanks for visiting my profile!** ⭐
