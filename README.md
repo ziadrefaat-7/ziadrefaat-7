@@ -23,7 +23,8 @@ An automatic smart trash bin built using Arduino, sensors, a motor, and electron
 ________________________
 ### 2. Heart Rate Monitor
 A project designed to measure heart rate using electronic sensors.
-
+![Heart Rate Monitoring System](./AD155656-34A4-4D47-8C22-FE4F5AD5A2AE.png)
+______________
 ##  Courses
 
 - Find Insights with AI – Cisco
