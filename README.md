@@ -56,3 +56,18 @@ To improve my technical skills, build creative projects, and grow as a Computer 
 _____________________________
 
 **Thanks for visiting my profile!** ⭐
+<p align="center">
+  <a href="https://www.linkedin.com/in/ziad-refaat-744316454">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/share/1CQn6uap2b/">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/ziadrefaat0">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://snapchat.com/t/XPYLviAd">
+    <img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" />
+  </a>
+</p>
+
