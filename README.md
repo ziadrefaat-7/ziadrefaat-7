@@ -19,7 +19,7 @@ I'm a Computer Science student interested in technology, programming, hardware p
 
 ### 1. Smart Trash Bin
 An automatic smart trash bin built using Arduino, sensors, a motor, and electronic components.
-![Smart Automatic Dustbin](https://github.com/ziadrefaat-7/smart-bin-project-2026/blob/main/0B5F8F77-930E-4F6E-A64B-21851D72E37F.png)
+![Smart Automatic Dustbin](./0B5F8F77-930E-4F6E-A64B-21851D72E37F.png)
 ________________________
 ### 2. Heart Rate Monitor
 A project designed to measure heart rate using electronic sensors.
